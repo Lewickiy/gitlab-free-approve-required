@@ -98,4 +98,4 @@ Since the author of the MR might also have the ability to approve their own chan
 
 Good luck and thanks for reading!
 
-*P.S. If you have more interesting or secure implementations of this functionality, please share them in the comments or suggest changes/improvements to this material*
+*P.S. If you have more interesting or secure implementations of this functionality, please share them in the comments or suggest changes/improvements to this material.*
